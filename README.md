@@ -25,6 +25,7 @@ I tested 50 questions across three sample PDFs. Vector search returned the corre
 
 | Project | How it works | See the code |
 | --- | --- | --- |
+| [JDScroll](https://github.com/kvikitareddy-git/JDScroll) | I built a Chrome and Edge extension that expands LinkedIn job descriptions and brings the original lines about experience, work mode and shifts to the top. | [Reader logic](https://github.com/kvikitareddy-git/JDScroll/blob/main/extension/reader.js) |
 | [RideStats](https://github.com/kvikitareddy-git/RideStats) | I used 2011 bike rentals to choose shift times and tested them on 2012 data. Moving weekend and holiday shifts to noon would have covered **39,727 more rides** with the same hours. | [SQL analysis](https://github.com/kvikitareddy-git/RideStats/blob/main/sql/analysis.sql) |
 | [TicketStats](https://github.com/kvikitareddy-git/TicketStats) | I cleaned **3,625 simulated support tickets**, compared missed deadlines by product and tracked weekly volume with a four-week moving average. | [SQL queries](https://github.com/kvikitareddy-git/TicketStats/blob/main/sql/support_metrics.sql) |
 | [JobFit](https://github.com/kvikitareddy-git/JobFit) | The app compares a PDF résumé with a job description. It shows which keywords contributed to the score and lists up to five missing skills to review. | [Scoring logic](https://github.com/kvikitareddy-git/JobFit/blob/main/backend/server.js) |
