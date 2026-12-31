@@ -25,6 +25,7 @@ I tested 50 questions across three sample PDFs. Vector search returned the corre
 
 | Project | How it works | See the code |
 | --- | --- | --- |
+| [SentinelGuard](https://github.com/kvikitareddy-git/SentinelGuard) | I built a Python SOC lab that turns **402 simulated security events** into **13 incidents**. Analysts can review evidence, document decisions and escalate cases to L2. | [Detection rules](https://github.com/kvikitareddy-git/SentinelGuard/blob/main/sentinelguard/engine.py) |
 | [JDScroll](https://github.com/kvikitareddy-git/JDScroll) | I built a Chrome and Edge extension that expands LinkedIn job descriptions and brings the original lines about experience, work mode and shifts to the top. | [Reader logic](https://github.com/kvikitareddy-git/JDScroll/blob/main/extension/reader.js) |
 | [RideStats](https://github.com/kvikitareddy-git/RideStats) | I used 2011 bike rentals to choose shift times and tested them on 2012 data. Moving weekend and holiday shifts to noon would have covered **39,727 more rides** with the same hours. | [SQL analysis](https://github.com/kvikitareddy-git/RideStats/blob/main/sql/analysis.sql) |
 | [TicketStats](https://github.com/kvikitareddy-git/TicketStats) | I cleaned **3,625 simulated support tickets**, compared missed deadlines by product and tracked weekly volume with a four-week moving average. | [SQL queries](https://github.com/kvikitareddy-git/TicketStats/blob/main/sql/support_metrics.sql) |
